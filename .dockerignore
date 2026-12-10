@@ -1,0 +1,10 @@
+.git
+.DS_Store
+bin/
+docker/
+docker.tgz
+gitops-temp/
+**/__pycache__
+*.pyc
+Jenkinsfile
+test-commit.txt
